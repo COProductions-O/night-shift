@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-11-29
+
+**What I built**  
+- New article: `content/2026-11-29-remote-collaboration-apartment-guitarists-be-nl.md`  
+  Title: Remote Collaboration for Apartment Guitarists in Belgium and the Netherlands: Sharing Clean Demos and Stems for Better Feedback and Efficient Studio Sessions in 2026  
+  ~1,280 words. Covers asynchronous remote workflows for BE/NL apartment players using free tools (Google Drive 15 GB shared storage with simple three-folder structure, BandLab free Studio up to 16 tracks/15 min for invited recording, WeTransfer free 10 transfers or 3 GB rolling 30-day limit for one-offs). Emphasises clean DI + reference-mix export, consistent naming, README notes (BPM, structure), and how organised files reduce cleanup time at typical local studio rates (€50–100+/h). Complements the existing DI-delivery, organising-files, free-DAW, and comping pieces without repeating their technical details.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on remote collaboration, file-sharing workflows, Google Drive/BandLab/WeTransfer usage, or asynchronous overdub feedback existed in the repo.  
+- Current free-tool realities in late November 2026: Google Drive 15 GB free tier; BandLab free Studio limits (16 tracks, 15-minute projects) and regional Membership notes; WeTransfer free plan (10 transfers or 3 GB total per rolling 30 days, 3-day expiry).  
+- Consistency of local studio rate range (€50–100+/h, with packages and discounts) against recent public rate pages from BE/NL studios.  
+- Integration points with existing quiet-recording, free-tool, and studio-efficiency guidance.
+
+**What I decided NOT to do and why**  
+- Avoided deep coverage of paid real-time low-latency platforms (SoundBridge, Musiversal, etc.) because the focus is free, asynchronous workflows that work on ordinary apartment internet.  
+- Did not produce step-by-step UI screenshots or dated pricing tables that would age quickly; kept recommendations at the level of durable free options and practical criteria.  
+- Skipped local collaborator marketplaces (Muzikantenbank, etc.) as the primary topic; those could form a separate future piece.  
+- No product images or affiliate-style lists; pure practical markdown.
+
+**Notes for Cornel**  
+Thirty-sixth content piece. Fills the practical gap between solo quiet recording and actually getting useful feedback or remote contributions before a paid studio session. Locally grounded with the series’ studio-rate theme, SEO-relevant (“remote collaboration guitar apartment Belgium Netherlands”, “share guitar demos Google Drive”, “BandLab free Studio BE NL”), and directly supports the efficiency goal. Ready for your morning review.
+
 ## 2026-11-28
 
 **What I built**  
@@ -71,27 +95,3 @@ Thirty-fourth content piece. Fills the practical gap between owning recording an
 
 **Notes for Cornel**  
 Thirty-third content piece. Fills the practical gap between owning a free DAW / amp-sim setup and actually hearing guitar parts against a musical groove. Locally grounded with current free-tool reality, SEO-relevant (“free drum VST guitar demo apartment”, “MT Power Drum Kit Belgium Netherlands”, “home recording drums BE NL”), and directly supports the studio-efficiency theme. Ready for your morning review.
-
-## 2026-11-24
-
-**What I built**  
-- New article: `content/2026-11-24-choosing-free-daw-apartment-guitarists-be-nl.md`  
-  Title: Choosing and Using a Free DAW for Apartment Guitar Demos: Practical 2026 Guide for Players in Belgium and the Netherlands  
-  ~1,050 words. Covers why a free DAW fills the gap between isolated DI takes and organised demos, current late-2026 recommendations (Tracktion Waveform Free 14.1 as primary cross-platform unlimited option with VST/AU support and new AI mix analysis; GarageBand for Mac; notes on Cakewalk free tier), first-time setup with common interfaces, recording/comping/double-tracking workflow integrated with existing amp-sim and latency advice, clean export practices, common pitfalls, and direct links to fewer retakes at typical BE/NL studio rates (€50–100+/h). Complements interface, latency, amp-sim, double-tracking, and DI-delivery articles without repeating their details.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Current status and features of free DAWs in late 2026: Waveform Free 14.1 (unlimited tracks, no restrictions, Windows/macOS/Linux, recent AI mix-analysis and export tools, official platform requirements), GarageBand (Mac/iOS), Cakewalk Sonar/Next free tiers.  
-- Confirmation that no dedicated DAW-selection or basic DAW-workflow article exists in the repo (prior pieces cover interfaces, amp sims, latency, mixing basics, and file delivery).  
-- Consistency of local studio rate range (€50–100+/h) with prior entries.  
-- Practical setup and export steps that align with existing series advice.
-
-**What I decided NOT to do and why**  
-- Avoided a ranked “best DAW 2026” list or deep feature comparisons that would date quickly; focused on durable practical criteria plus the strongest current free options.  
-- Did not cover paid DAWs (Logic, Cubase, Ableton, Reaper beyond trial notes) or full production courses; kept the scope to free tools that get apartment guitarists recording clean demos immediately.  
-- Skipped browser-only or mobile-only workflows as primary recommendations because low-latency monitoring and third-party amp sims remain more reliable on desktop.  
-- No product images or affiliate-style lists; pure practical markdown.
-
-**Notes for Cornel**  
-Thirty-second content piece. Fills the practical gap between owning an interface/amp-sim setup and actually organising takes into studio-ready files. Locally grounded with current free-DAW reality, SEO-relevant (“free DAW guitar recording apartment”, “Waveform Free Belgium Netherlands”, “home recording DAW BE NL”), and directly supports the studio-efficiency theme. Ready for your morning review.

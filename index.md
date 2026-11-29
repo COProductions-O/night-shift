@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Remote Collaboration for Apartment Guitarists in Belgium and the Netherlands: Sharing Clean Demos and Stems for Better Feedback and Efficient Studio Sessions in 2026](content/2026-11-29-remote-collaboration-apartment-guitarists-be-nl.md)**  
+  Practical 2026 guide to asynchronous remote collaboration using free tools (Google Drive 15 GB, BandLab free Studio, WeTransfer). Prepare clean DI/amp-sim demos, stems, and READMEs so teachers and collaborators give precise feedback and studios spend less time on cleanup at typical local rates (€50–100+/h). Complements the DI-delivery, organising-files, free-DAW, and comping articles.
+
 - **[Comping Guitar Takes at Home: Building Cleaner Performances for Demos and Efficient Studio Sessions in Belgium and the Netherlands](content/2026-11-28-comping-guitar-takes-apartment-demos-be-nl.md)**  
   Practical 2026 guide to recording and comping multiple guitar takes quietly in BE/NL apartments using free DAWs (Waveform Free take lanes, GarageBand Take Folders). How clean home composites reduce retakes and save money at typical local studio rates (€50–100+/h). Complements the free-DAW, latency, double-tracking, and DI-delivery articles.
 
