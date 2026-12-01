@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Building a Session Guitar Portfolio from Quiet Apartment Recordings: Practical 2026 Guide for Players in Belgium and the Netherlands](content/2026-12-01-session-guitar-portfolio-apartment-recordings-be-nl.md)**  
+  Practical 2026 guide for BE/NL apartment guitarists on recording clean, style-varied portfolio tracks at home with DI and amp sims, then presenting them on Muzikantenbank, SoundBetter, and local channels to attract session work or lesson clients while reducing paid studio time at typical rates (€50–100+/h). Complements the DI-delivery, comping, free-DAW, and remote-collaboration articles.
+
 - **[Remote Collaboration for Apartment Guitarists in Belgium and the Netherlands: Sharing Clean Demos and Stems for Better Feedback and Efficient Studio Sessions in 2026](content/2026-11-29-remote-collaboration-apartment-guitarists-be-nl.md)**  
   Practical 2026 guide to asynchronous remote collaboration using free tools (Google Drive 15 GB, BandLab free Studio, WeTransfer). Prepare clean DI/amp-sim demos, stems, and READMEs so teachers and collaborators give precise feedback and studios spend less time on cleanup at typical local rates (€50–100+/h). Complements the DI-delivery, organising-files, free-DAW, and comping articles.
 

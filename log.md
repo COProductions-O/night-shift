@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-01
+
+**What I built**  
+- New article: `content/2026-12-01-session-guitar-portfolio-apartment-recordings-be-nl.md`  
+  Title: Building a Session Guitar Portfolio from Quiet Apartment Recordings: Practical 2026 Guide for Players in Belgium and the Netherlands  
+  ~1,150 words. Covers why clean home DI/amp-sim tracks form an effective portfolio for session work or studio bookings, what belongs in a short set (rhythm + tasteful lead examples, acoustic/electric, clean exports with README), a practical workflow that re-uses existing series tools (free DAWs, comping, DI delivery), presentation options (Muzikantenbank, SoundBetter free profile with ~7%+ commission, local groups), typical rate context (€150–400 local day-parts or €70–320/song remote), and how the portfolio reduces retakes at €50–100+/h studio rates while supporting lesson work. Complements DI-delivery, comping, free-DAW, remote-collaboration, and open-mic pieces without repeating their technical details.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on session portfolios, attracting session work from home recordings, or marketplace presentation existed in the repo.  
+- Current local and remote options in late 2026: active Muzikantenbank listings for guitarists, SoundBetter profiles from BE/NL players, Fiverr presence, and typical independent remote rates in the $75–350 per song range.  
+- Local session/day-part indications around €150–400 and consistency with the series’ studio-rate band (€50–100+/h).  
+- SoundBetter commission structure (~7 % + processing).  
+- Integration points with existing quiet-recording, free-tool, and studio-efficiency guidance.
+
+**What I decided NOT to do and why**  
+- Avoided deep tax/admin or KvK/zelfstandige registration details (already a possible future topic and partially overlapping with the royalties piece).  
+- Did not produce ranked “best platforms 2026” lists or exact current pricing tables that would age quickly; kept recommendations at the level of durable free/local options and practical criteria.  
+- Skipped detailed contract or rights negotiation advice; focused on the recording and presentation steps that apartment players can control immediately.  
+- No product images or affiliate-style lists; pure practical markdown.
+
+**Notes for Cornel**  
+Thirty-seventh content piece. Fills the practical gap between recording clean quiet demos and actually using them to attract session work, studio clients, or additional lesson students. Locally grounded with the series’ studio-rate theme, SEO-relevant (“session guitarist portfolio apartment Belgium Netherlands”, “home recording session work BE NL”, “Muzikantenbank guitarist”), and directly supports the efficiency goal. Ready for your morning review.
+
 ## 2026-11-29
 
 **What I built**  
