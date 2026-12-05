@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-05
+
+**What I built**  
+- New article: `content/2026-12-05-fixing-fret-buzz-string-noise-intonation-apartment-guitar-demos-be-nl.md`  
+  Title: Fixing Fret Buzz, String Noise, and Intonation for Cleaner Apartment Guitar Demos in Belgium and the Netherlands  
+  ~1,180 words. Covers location-based diagnosis of fret buzz, safe small adjustments (relief and action), when to book a local luthier (typical €35–80 / ~€75 full setups), coated/fresh strings and technique for squeaks (Bax/Thomann prices ~€12–16), 12th-fret harmonic vs fretted intonation check, and a short pre-recording checklist so dry DI tracks stay clean. Directly reduces retakes and cleanup at typical BE/NL studio rates (€50–100+/h). Complements the existing guitar-setup-and-strings piece without repeating its broader maintenance advice.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on fret-buzz diagnosis, string-noise reduction, or recording-specific intonation checks existed in the repo (prior setup piece covers general maintenance and string timing).  
+- Current diagnostic sequences and relief targets from 2026 sources (location-based causes, 0.008–0.012 inch electric relief, small truss-rod increments).  
+- Local setup pricing: Gitaar Afstellen Nederland ~€75 full, independent shops €35–80 range, Belgian examples similar.  
+- Coated string availability and approximate prices at Bax Music and Thomann.  
+- Consistency of the series’ studio-rate band and integration with DI/amp-sim workflows.
+
+**What I decided NOT to do and why**  
+- Avoided a full step-by-step truss-rod or saddle tutorial that would overlap the existing setup article or risk encouraging unsafe adjustments.  
+- Did not produce ranked “best coated strings 2026” lists or exact current pricing tables that age quickly; kept recommendations at the level of durable options and practical criteria.  
+- Skipped deep coverage of electrical hum, ground loops, or plugin noise reduction (already partially addressed in other pieces and secondary to mechanical instrument issues).  
+- No product images or affiliate-style lists; pure practical markdown.
+
+**Notes for Cornel**  
+Thirty-eighth content piece. Fills the practical gap between owning a basically set-up guitar and actually delivering clean, in-tune DI tracks that don’t waste studio time. Locally grounded with current luthier pricing and the series’ efficiency theme, SEO-relevant (“fret buzz apartment guitar recording Belgium Netherlands”, “fix string noise home demo BE NL”, “guitar intonation DI tracks”), and directly supports cleaner hand-offs to studios and teachers. Ready for your morning review.
+
 ## 2026-12-01
 
 **What I built**  

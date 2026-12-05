@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Fixing Fret Buzz, String Noise, and Intonation for Cleaner Apartment Guitar Demos in Belgium and the Netherlands](content/2026-12-05-fixing-fret-buzz-string-noise-intonation-apartment-guitar-demos-be-nl.md)**  
+  Practical 2026 guide for BE/NL apartment guitarists on diagnosing and reducing fret buzz, finger squeaks, and intonation problems so home DI and amp-sim tracks stay clean and reduce retakes at local studio rates (€50–100+/h). Complements the guitar-setup-and-strings article.
+
 - **[Building a Session Guitar Portfolio from Quiet Apartment Recordings: Practical 2026 Guide for Players in Belgium and the Netherlands](content/2026-12-01-session-guitar-portfolio-apartment-recordings-be-nl.md)**  
   Practical 2026 guide for BE/NL apartment guitarists on recording clean, style-varied portfolio tracks at home with DI and amp sims, then presenting them on Muzikantenbank, SoundBetter, and local channels to attract session work or lesson clients while reducing paid studio time at typical rates (€50–100+/h). Complements the DI-delivery, comping, free-DAW, and remote-collaboration articles.
 
