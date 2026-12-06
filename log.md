@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-06
+
+**What I built**  
+- New article: `content/2026-12-06-recording-guitar-cover-videos-apartments-be-nl.md`  
+  Title: Recording Guitar Cover Videos from Apartments in Belgium and the Netherlands: Practical 2026 Guide for Clean Audio, Simple Video, and YouTube-Ready Results  
+  ~1,120 words. Covers re-using quiet DI/amp-sim and free-DAW workflows for the audio, minimal phone + tripod video setups (Thomann/Bax smartphone holders ~€12–30), free editors (CapCut for speed, DaVinci Resolve for longer pieces), Content ID and revenue-sharing realities for straightforward covers (credit original, avoid master recordings), and how the resulting videos strengthen session/lesson portfolios while still reducing retakes at typical BE/NL studio rates (€50–100+/h). Complements free-DAW, DI-delivery, session-portfolio, royalties, and noise-etiquette pieces without repeating their technical details.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on YouTube/social cover videos, phone video setups, free video editors, or Content ID workflows for covers existed in the repo.  
+- Current 2026 free-editor landscape (CapCut free tier, DaVinci Resolve free version with no watermark).  
+- Content ID and cover monetization mechanics (revenue sharing when publishers opt in; SABAM/Buma-Stemra context for straightforward covers).  
+- Approximate local accessory pricing for phone stands/tripods at Thomann and Bax Music.  
+- Consistency of the series’ studio-rate band and integration with existing quiet-recording guidance.
+
+**What I decided NOT to do and why**  
+- Avoided deep camera/lighting gear lists or ranked “best phone tripods 2026” that would age quickly; kept recommendations at the level of durable free/low-cost options and practical criteria.  
+- Did not produce step-by-step UI screenshots or dated pricing tables for editors or accessories.  
+- Skipped detailed tax or business-registration advice for monetized channels (already flagged as a possible future topic and partially overlapping with royalties).  
+- No product images or affiliate-style lists; pure practical markdown.
+
+**Notes for Cornel**  
+Thirty-ninth content piece. Fills the practical gap between recording clean quiet demos and actually publishing them as visible, searchable cover videos that can attract students, session work, or studio interest. Locally grounded with the series’ efficiency and free-tool theme, SEO-relevant (“guitar cover video apartment Belgium Netherlands”, “YouTube guitar cover Content ID”, “phone guitar cover recording BE NL”), and directly supports portfolio and traffic goals. Ready for your morning review.
+
 ## 2026-12-05
 
 **What I built**  

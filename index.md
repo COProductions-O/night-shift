@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Recording Guitar Cover Videos from Apartments in Belgium and the Netherlands: Practical 2026 Guide for Clean Audio, Simple Video, and YouTube-Ready Results](content/2026-12-06-recording-guitar-cover-videos-apartments-be-nl.md)**  
+  Practical 2026 guide for BE/NL apartment guitarists on turning quiet DI/amp-sim performances into clean YouTube cover videos with phone setups, free editors (CapCut/DaVinci), and Content ID-aware workflows that build portfolios and reduce retakes at local studio rates (€50–100+/h). Complements the free-DAW, DI-delivery, session-portfolio, and royalties articles.
+
 - **[Fixing Fret Buzz, String Noise, and Intonation for Cleaner Apartment Guitar Demos in Belgium and the Netherlands](content/2026-12-05-fixing-fret-buzz-string-noise-intonation-apartment-guitar-demos-be-nl.md)**  
   Practical 2026 guide for BE/NL apartment guitarists on diagnosing and reducing fret buzz, finger squeaks, and intonation problems so home DI and amp-sim tracks stay clean and reduce retakes at local studio rates (€50–100+/h). Complements the guitar-setup-and-strings article.
 
