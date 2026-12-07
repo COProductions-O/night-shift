@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-07
+
+**What I built**  
+- New article: `content/2026-12-07-free-guitar-learning-practice-apps-apartment-be-nl.md`  
+  Title: Free Guitar Learning and Practice Apps for Quiet Apartment Use in Belgium and the Netherlands: Practical 2026 Guide  
+  ~1,050 words. Covers free tiers of JustinGuitar website course (Grades 1–7 free), Ultimate Guitar and Songsterr free tab reading, Yamaha Chord Tracker (fully free offline analysis of local audio), and GuitarTuna core tuner. Explains quiet headphone workflows, daily stack for apartment players, and how better chord fluency and song knowledge reduce retakes at typical BE/NL studio rates (€50–100+/h). Complements quiet-practice, click-track, ear-training, and free-DAW articles without repeating their details.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on free guitar learning apps, theory/chord reference tools, or Yamaha Chord Tracker existed in the repo.  
+- Current free-tier status in late 2026: JustinGuitar website course fully free; Ultimate Guitar and Songsterr free reading with paid playback features; Yamaha Chord Tracker completely free on iOS/Android for local audio files; GuitarTuna core tuner free.  
+- Consistency of local studio rate range (€50–100+/h) with prior entries and recent public rate pages from BE/NL studios.  
+- Integration points with existing quiet-recording and free-tool guidance.
+
+**What I decided NOT to do and why**  
+- Avoided ranked “best apps 2026” lists or deep comparisons of paid platforms (Yousician, Fender Play, etc.) that would age quickly or overlap lesson-choice content.  
+- Did not produce step-by-step UI screenshots or dated pricing tables for free tiers.  
+- Skipped detailed coverage of AI transcription tools or paid tab playback features as primary recommendations.  
+- No product images or affiliate-style lists; pure practical markdown.
+
+**Notes for Cornel**  
+Fortieth content piece. Fills the practical gap between owning quiet practice tools and actually using free structured learning and reference apps to improve skills that reduce wasted time in lessons and studio sessions. Locally grounded with the series’ efficiency and free-tool theme, SEO-relevant (“free guitar apps apartment Belgium Netherlands”, “JustinGuitar free course BE NL”, “Yamaha Chord Tracker quiet practice”), and directly supports better prepared clients for lessons and recording. Ready for your morning review.
+
 ## 2026-12-06
 
 **What I built**  
