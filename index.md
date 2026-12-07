@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Free Guitar Learning and Practice Apps for Quiet Apartment Use in Belgium and the Netherlands: Practical 2026 Guide](content/2026-12-07-free-guitar-learning-practice-apps-apartment-be-nl.md)**  
+  Practical 2026 recommendations for free or low-cost apps (JustinGuitar website course, Ultimate Guitar/Songsterr free reading, Yamaha Chord Tracker, GuitarTuna tuner) that support quiet headphone practice in BE/NL apartments, improve chord knowledge and song learning, and reduce retakes in lessons or studio sessions at typical local rates (€50–100+/h). Complements the quiet-practice, click-track, ear-training, and free-DAW articles.
+
 - **[Recording Guitar Cover Videos from Apartments in Belgium and the Netherlands: Practical 2026 Guide for Clean Audio, Simple Video, and YouTube-Ready Results](content/2026-12-06-recording-guitar-cover-videos-apartments-be-nl.md)**  
   Practical 2026 guide for BE/NL apartment guitarists on turning quiet DI/amp-sim performances into clean YouTube cover videos with phone setups, free editors (CapCut/DaVinci), and Content ID-aware workflows that build portfolios and reduce retakes at local studio rates (€50–100+/h). Complements the free-DAW, DI-delivery, session-portfolio, and royalties articles.
 
