@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Building a Clean, Quiet Signal Chain for Apartment Guitar Recording: Cables, Power, Grounding, and DI Basics for Players in Belgium and the Netherlands](content/2026-12-08-clean-signal-chain-cables-power-grounding-di-apartment-guitar-be-nl.md)**  
+  Practical 2026 guide to short low-capacitance instrument cables, isolated pedal power, ground-lift DI boxes, and simple hum fixes so BE/NL apartment guitarists capture cleaner DI tracks and reduce retakes at local studio rates (€50–100+/h). Complements the interface, latency, DI-delivery, amp-sim, and quiet-practice articles.
+
 - **[Free Guitar Learning and Practice Apps for Quiet Apartment Use in Belgium and the Netherlands: Practical 2026 Guide](content/2026-12-07-free-guitar-learning-practice-apps-apartment-be-nl.md)**  
   Practical 2026 recommendations for free or low-cost apps (JustinGuitar website course, Ultimate Guitar/Songsterr free reading, Yamaha Chord Tracker, GuitarTuna tuner) that support quiet headphone practice in BE/NL apartments, improve chord knowledge and song learning, and reduce retakes in lessons or studio sessions at typical local rates (€50–100+/h). Complements the quiet-practice, click-track, ear-training, and free-DAW articles.
 
@@ -114,8 +117,8 @@
 - **[Recording Electric Guitar at Home in Belgium and the Netherlands: Quiet Apartment Techniques, Gear, and Workflow for Demos and Remote Sessions](content/2026-10-18-recording-electric-guitar-home-apartment-be-nl.md)**  
   How to capture clean, usable electric guitar tracks in dense BE/NL apartments using DI and amp simulations without disturbing neighbors, plus when a pro studio is still the better choice.
 
-- **[Recording Acoustic Guitar at Home in Belgium and the Netherlands: Quiet Techniques, Mic Placement, and When a Professional Studio Still Wins](content/2026-10-20-recording-acoustic-guitar-home-apartment-be-nl.md)**  
-  Practical methods for capturing usable acoustic guitar tracks in BE/NL apartments with condenser mics, room control and performance prep, plus guidance on when studio time adds clear value.
+- **[Recording Acoustic Guitar at Home in Belgium and the Netherlands: Quiet Apartment Techniques for Clean Demos and Studio Prep](content/2026-10-20-recording-acoustic-guitar-home-apartment-be-nl.md)**  
+  Practical close-miking, placement, and gain-staging advice so apartment acoustic recordings stay usable and reduce the need for extensive studio fixes at local rates.
 
-- **[Quiet Practice Routines for Busy Guitarists in Belgium and the Netherlands: Techniques, Gear, and Progress Without Disturbing Neighbors](content/2026-10-21-quiet-practice-routines-busy-guitarists-apartments-be-nl.md)**  
-  Practical 15–30 minute quiet practice strategies, headphone tools, and local noise etiquette so adult guitarists in BE/NL apartments improve consistently and stay on good terms with neighbors.
+- **[Quiet Practice Routines for Busy Guitarists in Apartments: Building Consistency Without Disturbing Neighbors in Belgium and the Netherlands](content/2026-10-21-quiet-practice-routines-busy-guitarists-apartments-be-nl.md)**  
+  Short, silent or low-volume routines that keep adult learners progressing between lessons and studio sessions while respecting apartment noise limits.

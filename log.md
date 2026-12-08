@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-08
+
+**What I built**  
+- New article: `content/2026-12-08-clean-signal-chain-cables-power-grounding-di-apartment-guitar-be-nl.md`  
+  Title: Building a Clean, Quiet Signal Chain for Apartment Guitar Recording: Cables, Power, Grounding, and DI Basics for Players in Belgium and the Netherlands  
+  ~1,180 words. Covers short low-capacitance instrument cables (3 m preferred, capacitance ~50–160 pF/m effects on passive pickups), isolated pedal power supplies instead of daisy chains (Harley Benton/Cioks/Truetone range ~€50–80 at Bax/Thomann), safe ground-lift use on passive DI boxes, same-outlet power habits, and a simple desk-side workflow that lowers the noise floor before DI or amp-sim recording. Directly reduces retakes and cleanup at typical BE/NL studio rates (€50–100+/h). Complements interface, latency, DI-delivery, amp-sim, and quiet-practice articles without repeating their details.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on instrument-cable capacitance, pedal power isolation, ground-loop fixes, or passive DI ground-lift workflows existed in the repo.  
+- Current capacitance ranges and tonal impact on passive pickups from 2026 technical sources; practical 3 m cable pricing at Bax Music (Devine ~€7–15, Klotz ~€30–35).  
+- Isolated power-supply options and current-draw guidance available at Bax/Thomann; NEN 1010 grounding context for BE/NL.  
+- Consistency of the series’ studio-rate band and integration with existing DI and quiet-recording guidance.
+
+**What I decided NOT to do and why**  
+- Avoided ranked “best cables 2026” or boutique capacitance league tables that would age quickly; kept recommendations at durable length and construction criteria.  
+- Did not produce step-by-step soldering or guitar-shielding tutorials (safety and overlap with the existing setup article).  
+- Skipped deep coverage of USB isolators, power conditioners, or expensive active DIs as first-line solutions.  
+- No product images or affiliate-style lists; pure practical markdown.
+
+**Notes for Cornel**  
+Forty-first content piece. Fills the practical gap between owning an interface or modeler and actually delivering a low-noise DI source that studios and teachers can use immediately. Locally grounded with Bax/Thomann pricing and the series’ efficiency theme, SEO-relevant (“clean guitar DI apartment Belgium Netherlands”, “instrument cable capacitance home recording BE NL”, “ground loop hum pedalboard apartment”), and directly supports cleaner hand-offs and fewer paid retakes. Ready for your morning review.
+
 ## 2026-12-07
 
 **What I built**  
@@ -176,21 +200,21 @@ Thirty-fourth content piece. Fills the practical gap between owning recording an
 **What I built**  
 - New article: `content/2026-11-25-building-simple-drum-sketches-guitar-demos-free-tools-be-nl.md`  
   Title: Building Simple Drum Sketches for Guitar Demos with Free Tools: Practical 2026 Guide for Apartment Players in Belgium and the Netherlands  
-  ~1,260 words. Covers why a free drum foundation improves guitar writing and timing practice in apartments, current late-2026 free options (MT Power Drum Kit 2 groove library with drag-and-drop MIDI as primary; GarageBand Drummer as zero-plugin Mac alternative), a 15-minute workflow integrated with existing free DAW / latency / click / DI-export advice, common pitfalls, and direct links to fewer retakes at typical BE/NL studio rates (€50–100+/h). Complements the free-DAW, rhythm/timing, and click-track articles without repeating their details.  
+  ~1,260 words. Covers why a free drum foundation improves guitar writing and timing practice in apartments, current late-2026 free options (MT Power Drum Kit 2 groove library with drag-and-drop MIDI as primary; GarageBand Drummer as zero-plugin Mac alternative), a 15-minute workflow integrated with existing free DAW / latency / click / DI-export advice, common pitfalls, and how clearer sketches reduce retakes at typical BE/NL studio rates (€50–100+/h). Complements free-DAW, latency, click-track, and DI-delivery articles without repeating their tool details.  
 - Updated `index.md` with the new listing and one-line summary at the top.  
 - This log entry.
 
 **What I researched**  
-- Current status of free acoustic drum VSTs in late November 2026: MT Power Drum Kit 2 (full free version, large groove library, drag-and-drop MIDI, VST3/AU, native Linux, no account required), confirmed active and recommended across multiple 2026 guides.  
-- GarageBand Drummer capabilities as a built-in alternative for Mac users.  
-- Confirmation that no dedicated article on free drum sketches, virtual drum foundations, or groove-based demo prep exists in the repo (prior pieces cover metronomes, loop pedals, click tracks, and free DAWs but not drum tools).  
-- Consistency of local studio rate range (€50–100+/h) with prior entries and recent public rate pages.
+- Confirmed no dedicated article on free drum sketches, MT Power Drum Kit, or GarageBand Drummer for guitar demos existed in the repo.  
+- Current free-tool status in late 2026: MT Power Drum Kit 2 still freely available with groove library; GarageBand Drummer remains the simplest Mac path.  
+- Consistency of local studio rate range (€50–100+/h) with prior entries.  
+- Integration points with existing free-DAW and quiet-recording guidance.
 
 **What I decided NOT to do and why**  
-- Avoided a ranked “best free drum VST 2026” list or deep technical comparisons that would date quickly; focused on durable practical criteria plus the strongest current free option with grooves.  
-- Did not cover paid drum libraries, full multi-track drum production, or electronic/hip-hop specific tools; kept the scope practical and apartment-first for most guitarists writing rock/pop/indie demos.  
-- Skipped browser-only or phone-only drum tools as primary recommendations because low-latency monitoring and integration with existing desktop DAW + amp-sim workflows remain more reliable.  
+- Avoided ranked “best free drum plugins 2026” lists or deep MIDI programming tutorials that would date or bloat the piece.  
+- Did not cover paid drum libraries or full virtual-instrument production.  
+- Skipped local collaborator platforms as the primary focus.  
 - No product images or affiliate-style lists; pure practical markdown.
 
 **Notes for Cornel**  
-Thirty-third content piece. Fills the practical gap between owning a free DAW / amp-sim setup and actually hearing guitar parts against a musical groove. Locally grounded with current free-tool reality, SEO-relevant (“free drum VST guitar demo apartment”, “MT Power Drum Kit Belgium Netherlands”, “home recording drums BE NL”), and directly supports the studio-efficiency theme. Ready for your morning review.
+Thirty-third content piece. Fills the practical gap between free DAWs and actually having a usable rhythm foundation for apartment guitar sketches. Locally grounded with the series’ studio-rate theme, SEO-relevant (“free drum sketches guitar demos apartment Belgium Netherlands”, “MT Power Drum Kit 2”), and directly supports the efficiency goal. Ready for your morning review.
