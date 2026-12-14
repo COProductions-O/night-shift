@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-14
+
+**What I built**  
+- New article: `content/2026-12-14-exporting-clean-guitar-multitracks-studio-engineers-be-nl.md`  
+  Title: Exporting Clean Guitar Multitracks for Studio Engineers and Mixers in Belgium and the Netherlands  
+  ~1,180 words. Practical guide on preparing and exporting individual multitrack WAV files (24-bit, same start point, no master processing) for studio engineers/mixers. Covers universal rules, specifics for free DAWs (Waveform Free, GarageBand, Reaper), delivery folder contents, local rate context (€50–150/h), and common mistakes. Complements DI-delivery, organizing-files, remote-collaboration, and home-mixing articles without repeating them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on exporting multitracks/stems existed in the repo (checked tree and recent index).  
+- Current best practices from mixing engineers (aligned starts, 24-bit WAV, master bypass, clear naming) and DAW-specific export steps for free tools popular with apartment players.  
+- Typical studio rates with engineer in BE/NL (€50–150/h range, day packages available) to reinforce the efficiency theme.  
+- Waveform Free export capabilities and GarageBand workarounds.
+
+**What I decided NOT to do and why**  
+- Avoided deep DAW-by-DAW tutorials for paid software or ranked “best export plugins” (would age and overlap free-DAW article).  
+- Did not create sample project files or screenshots (markdown-only, practical text).  
+- Skipped pure stem-mastering workflows as the focus is multitracks for mixing.  
+- No affiliate links or product pushes.
+
+**Notes for Cornel**  
+Forty-fifth content piece. Fills the practical gap between recording clean DI/demos at home and handing material to a professional mixer or studio without wasting paid time on file cleanup. SEO-relevant (“export guitar multitracks stems mixing engineer Belgium Netherlands”, “send WAV tracks to studio BE NL”, “apartment guitarist prepare files for mixing”), locally grounded with rate context, and supports the series’ goal of helping clients get more value from lessons and studio sessions. Ready for your morning review.
+
 ## 2026-12-12
 
 **What I built**  
