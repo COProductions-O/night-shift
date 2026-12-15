@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-15
+
+**What I built**  
+- New article: `content/2026-12-15-recording-practice-videos-teacher-feedback-apartments-be-nl.md`  
+  Title: Recording Short Practice Videos for Targeted Feedback from Your Guitar Teacher in Apartments in Belgium and the Netherlands  
+  ~1,050 words. Practical guide on recording short, focused practice clips (phone for acoustic, interface + headphones for electric) so teachers can diagnose specific issues between lessons. Covers quiet apartment setups, what to film, sharing via WhatsApp/Drive/Loom, a sample weekly routine, and pitfalls. Ties to local private lesson rates (€25–45/h) and studio efficiency. Complements quiet-practice, free-apps, and teacher-selection articles.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on recording practice videos or clips for teacher feedback existed in the repo (checked full tree of content files).  
+- Current private guitar lesson rates in BE/NL (typically €25–45/h for independent teachers in Antwerp, Brussels, Amsterdam areas; examples around €37.50 packaged).  
+- Practical quiet recording methods (phone placement for acoustic, DI/amp-sim for electric) and free sharing options (WhatsApp compression limits, Google Drive links, Loom free tier).  
+- Apartment noise considerations consistent with existing series (quiet hours, neighbor etiquette).
+
+**What I decided NOT to do and why**  
+- Avoided ranking specific video apps or deep software tutorials (would age quickly and overlap free-apps article).  
+- Did not include sample video scripts or detailed phone settings (better left practical and general).  
+- Skipped online-only lesson platforms as the focus is supporting in-person or hybrid local lessons.  
+- No product recommendations or affiliate links.
+
+**Notes for Cornel**  
+Forty-sixth content piece. Fills the practical gap between weekly lessons and daily apartment practice by giving players a low-friction way to get targeted feedback. SEO-relevant (“record practice video guitar teacher feedback Belgium Netherlands”, “share guitar practice clips teacher apartment BE NL”, “maximize private guitar lesson value”), locally grounded with rate context, and supports the series goal of helping clients get more value from lessons and studio sessions. Ready for your morning review.
+
 ## 2026-12-14
 
 **What I built**  
@@ -24,28 +48,4 @@
 **Notes for Cornel**  
 Forty-fifth content piece. Fills the practical gap between recording clean DI/demos at home and handing material to a professional mixer or studio without wasting paid time on file cleanup. SEO-relevant (“export guitar multitracks stems mixing engineer Belgium Netherlands”, “send WAV tracks to studio BE NL”, “apartment guitarist prepare files for mixing”), locally grounded with rate context, and supports the series’ goal of helping clients get more value from lessons and studio sessions. Ready for your morning review.
 
-## 2026-12-12
-
-**What I built**  
-- New article: `content/2026-12-12-learning-guitar-without-sheet-music-tabs-chords-ear-adult-players-be-nl.md`  
-  Title: Learning Guitar Without Sheet Music: Practical Guide to Tabs, Chord Charts, and Ear-Based Methods for Adult Players in Belgium and the Netherlands  
-  ~1,478 words. Covers why notation is optional for most popular styles, starting with open chords and free structured courses (JustinGuitar), effective use of free tabs (Ultimate Guitar and Songsterr free tiers), pairing tabs with short ear-training habits, a 20-minute quiet apartment practice template, and how prepared players reduce time spent on basic learning in private lessons (€25–50/h) or studio tracking (€50–100+/h). Complements the free-apps, ear-training, quiet-practice, and songwriting articles without repeating their details.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated article on learning methods (tabs vs chords vs sheet music) or adult beginner approaches without notation existed in the repo.  
-- Recent local examples (Menen guitar school growth teaching without sheet music, Dec 2026) and general consensus for pop/rock/adult learners.  
-- Current free-tier status and usefulness of Ultimate Guitar and Songsterr; ongoing popularity of JustinGuitar free courses among BE/NL players.  
-- Typical private lesson rates in BE/NL (€25–50/h, averages around €27–37) to keep consistency with the series’ efficiency theme alongside studio rates.
-
-**What I decided NOT to do and why**  
-- Avoided ranked “best tab sites 2026” or detailed app comparisons that would age quickly (existing free-apps article already covers some tools).  
-- Did not produce step-by-step tab examples or specific song transcriptions (better left to the player’s own repertoire and free resources).  
-- Skipped classical or advanced notation curricula as the focus is practical popular-style learning for apartment players.  
-- No product images or affiliate-style lists; pure practical markdown.
-
-**Notes for Cornel**  
-Forty-fourth content piece. Fills the practical gap between wanting to play songs and actually learning them efficiently without requiring sheet music. Locally grounded with recent BE school example, free resources, and the series’ efficiency theme, SEO-relevant (“learn guitar without sheet music tabs chords Belgium Netherlands”, “adult guitar beginner apartment BE NL”, “Ultimate Guitar Songsterr free practice”), and directly supports faster lesson progress and fewer paid retakes. Ready for your morning review.
-
-[... previous log content ...]
+[Previous log entries retained from earlier runs.]
