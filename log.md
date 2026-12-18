@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-18
+
+**What I built**  
+- New article: `content/2026-12-18-pre-studio-technique-drills-clean-guitar-takes-apartments-be-nl.md`  
+  Title: 15-Minute Daily Technique Drills for Cleaner Guitar Takes: Getting Studio-Ready in Apartments Across Belgium and the Netherlands  
+  ~1,150 words. Practical metronome-based drills (subdivision ladder, clean fretting pressure, intentional muting, dynamic control) designed so apartment guitarists improve the specific skills that reduce editing and retakes in paid studio sessions. Includes local rate context (€50–150/h with engineer) and apartment execution notes. Complements quiet-practice routines, DI delivery, and maximizing-studio-time pieces without repeating them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated pre-studio technique-drill article existed (quiet-practice piece covers general 15–30 min habits and neighbor etiquette; this targets tracking cleanliness and efficiency).  
+- Common guitar recording pitfalls (timing drift, fretting noise/squeak, uneven dynamics, gain staging) from current practical sources.  
+- Metronome and fretting drills that translate directly to cleaner takes.  
+- Current local studio rate examples in BE/NL (roughly €50–150/h with engineer depending on room and service level).
+
+**What I decided NOT to do and why**  
+- Avoided a full multi-week curriculum or deep music-theory exercises (would overlap existing quiet-practice and ear-training articles).  
+- Did not include specific product recommendations, affiliate-style gear lists, or detailed amp-sim settings.  
+- Skipped re-amping, double-tracking, or full arrangement advice (already covered in dedicated pieces).  
+- No ranking of local studios or live venue lists.
+
+**Notes for Cornel**  
+Forty-eighth content piece. Fills the practical gap between daily quiet practice and the moment a player walks into a paid studio session. SEO-relevant (“cleaner guitar takes studio Belgium Netherlands”, “apartment guitar technique drills for recording BE NL”, “prepare for guitar tracking session”), locally grounded with rate context, and supports the series goal of helping clients get more value from both practice time and professional studio bookings. Ready for your morning review.
+
 ## 2026-12-17
 
 **What I built**  
@@ -23,29 +47,5 @@
 
 **Notes for Cornel**  
 Forty-seventh content piece. Fills the practical gap between open-mic participation and the first short café or bar set. SEO-relevant (“prepare first guitar gig Belgium Netherlands”, “small venue setlist checklist guitarist BE NL”, “café gig preparation apartment guitarist”), locally grounded, and supports the series goal of helping players move from private practice to real performances. Ready for your morning review.
-
-## 2026-12-15
-
-**What I built**  
-- New article: `content/2026-12-15-recording-practice-videos-teacher-feedback-apartments-be-nl.md`  
-  Title: Recording Short Practice Videos for Targeted Feedback from Your Guitar Teacher in Apartments in Belgium and the Netherlands  
-  ~1,050 words. Practical guide on recording short, focused practice clips (phone for acoustic, interface + headphones for electric) so teachers can diagnose specific issues between lessons. Covers quiet apartment setups, what to film, sharing via WhatsApp/Drive/Loom, a sample weekly routine, and pitfalls. Ties to local private lesson rates (€25–45/h) and studio efficiency. Complements quiet-practice, free-apps, and teacher-selection articles.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated article on recording practice videos or clips for teacher feedback existed in the repo (checked full tree of content files).  
-- Current private guitar lesson rates in BE/NL (typically €25–45/h for independent teachers in Antwerp, Brussels, Amsterdam areas; examples around €37.50 packaged).  
-- Practical quiet recording methods (phone placement for acoustic, DI/amp-sim for electric) and free sharing options (WhatsApp compression limits, Google Drive links, Loom free tier).  
-- Apartment noise considerations consistent with existing series (quiet hours, neighbor etiquette).
-
-**What I decided NOT to do and why**  
-- Avoided ranking specific video apps or deep software tutorials (would age quickly and overlap free-apps article).  
-- Did not include sample video scripts or detailed phone settings (better left practical and general).  
-- Skipped online-only lesson platforms as the focus is supporting in-person or hybrid local lessons.  
-- No product recommendations or affiliate links.
-
-**Notes for Cornel**  
-Forty-sixth content piece. Fills the practical gap between weekly lessons and daily apartment practice by giving players a low-friction way to get targeted feedback. SEO-relevant (“record practice video guitar teacher feedback Belgium Netherlands”, “share guitar practice clips teacher apartment BE NL”, “maximize private guitar lesson value”), locally grounded with rate context, and supports the series goal of helping clients get more value from lessons and studio sessions. Ready for your morning review.
 
 [Previous log entries retained from earlier runs.]

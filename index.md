@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[15-Minute Daily Technique Drills for Cleaner Guitar Takes: Getting Studio-Ready in Apartments Across Belgium and the Netherlands](content/2026-12-18-pre-studio-technique-drills-clean-guitar-takes-apartments-be-nl.md)**  
+  Practical 2026 guide for apartment guitarists in BE/NL on short metronome drills that improve timing, fretting cleanliness, dynamics, and noise control so paid studio sessions (€50–150/h) spend less time on basic fixes. Complements quiet-practice, DI-delivery, and maximizing-studio-time articles.
+
 - **[Preparing for Your First Small Gig as a Guitarist in Belgium and the Netherlands](content/2026-12-17-preparing-first-small-gig-guitarists-be-nl.md)**  
   Practical 2026 guide for apartment guitarists in BE/NL on building a playable setlist, packing reliable gear, running a quiet warm-up, handling soundcheck at cafés and bars, and managing nerves so the first 30–45 minute slot feels controlled. Complements open-mic and quiet-practice articles.
 
