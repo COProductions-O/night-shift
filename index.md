@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Choosing Guitar String Gauges for Comfortable Apartment Practice, Lessons, and Clean Studio Takes in Belgium and the Netherlands](content/2026-12-21-choosing-guitar-string-gauges-apartment-practice-studio-be-nl.md)**  
+  Practical 2026 guide for apartment guitarists and adult learners in BE/NL on electric (9-42 vs 10-46) and acoustic (light/custom-light) gauges that reduce fretting fatigue, support quiet practice, and deliver consistent tone for home demos and paid studio sessions. Complements the existing setup and strings article without overlapping it.
+
 - **[15-Minute Daily Technique Drills for Cleaner Guitar Takes: Getting Studio-Ready in Apartments Across Belgium and the Netherlands](content/2026-12-18-pre-studio-technique-drills-clean-guitar-takes-apartments-be-nl.md)**  
   Practical 2026 guide for apartment guitarists in BE/NL on short metronome drills that improve timing, fretting cleanliness, dynamics, and noise control so paid studio sessions (€50–150/h) spend less time on basic fixes. Complements quiet-practice, DI-delivery, and maximizing-studio-time articles.
 

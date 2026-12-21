@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-21
+
+**What I built**  
+- New article: `content/2026-12-21-choosing-guitar-string-gauges-apartment-practice-studio-be-nl.md`  
+  Title: Choosing Guitar String Gauges for Comfortable Apartment Practice, Lessons, and Clean Studio Takes in Belgium and the Netherlands  
+  ~1,050 words. Practical guide on electric (9–42 for comfort/bends vs 10–46 standard all-rounder) and acoustic (custom-light / light phosphor bronze) gauges. Emphasizes reduced fretting fatigue for adult learners, lower unplugged volume for apartment practice, and consistent feel for home demos that later go to studio. Notes local retail availability (Thomann, Bax Music), coated options, and the need to match gauge to setup. Complements the existing 2026-10-29 setup-and-strings article without repeating its luthier-cost or full-setup content.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated string-gauge article existed (setup piece covers professional setups, general string-change timing, and local luthier rates).  
+- Common gauge recommendations for beginners and adult players (9-42 / 10-46 electric; 11-52 / 12-53 acoustic) and their effects on tension, bends, and fatigue.  
+- Local top-sellers and pricing range via Thomann.be and Bax-shop (Ernie Ball / D’Addario 10-46, Elixir coated).  
+- Supporting context on quiet-hour expectations in BE/NL apartments (municipal rules, no single national window) to keep the apartment angle grounded.
+
+**What I decided NOT to do and why**  
+- Avoided deep brand shoot-outs, affiliate-style product lists, or specific tension calculations (would age quickly and overlap gear-focused pieces).  
+- Did not re-cover professional setup steps, string-change timing for recording, or reamping workflows (already present in dedicated articles).  
+- Skipped classical/nylon gauges and extreme heavy or baritone sets as outside the primary adult-apartment / studio-prep audience.  
+- No ranking of local music shops or studios.
+
+**Notes for Cornel**  
+Forty-ninth content piece. Fills the practical gap between “get a setup” and day-to-day playability choices that affect practice comfort and recording consistency. SEO-relevant (“guitar string gauges apartment Belgium Netherlands”, “best string gauge adult beginners BE NL”, “guitar strings for home recording studio BE NL”), locally grounded with retail context, and supports the series goal of helping clients get more value from practice time, lessons, and professional bookings. Ready for your morning review.
+
 ## 2026-12-18
 
 **What I built**  
