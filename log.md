@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-22
+
+**What I built**  
+- New article: `content/2026-12-22-hearing-protection-safe-monitoring-apartment-guitarists-be-nl.md`  
+  Title: Protecting Your Hearing and Managing Safe Monitoring Levels for Apartment Guitar Practice and Home Recording in Belgium and the Netherlands  
+  ~1,310 words. Practical guide on safe headphone targets (~70–78 dB(A) for most apartment work), WHO/ITU 80 dB / 40 h weekly and NIOSH 85 dB / 8 h context, Dutch occupational action levels, simple self-checks and break habits, separation of input gain vs monitor volume, and high-fidelity earplugs (Alpine MusicSafe Pro and similar, available via Thomann.nl / Bax / Alpine channels). Complements existing headphones, quiet-practice, and studio-prep pieces without overlapping gear lists.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated hearing-protection or monitoring-level article existed (headphones piece covers selection/isolation; this targets exposure dose and long-term safety).  
+- Current WHO/ITU safe-listening standard (80 dB(A) for 40 h/week adults), NIOSH 85 dB(A)/8 h with 3 dB exchange, Dutch Arbobesluit action/limit values (~80/87 dB(A)).  
+- Local availability of musician earplugs (Alpine MusicSafe Pro top-seller on Thomann.nl ~€23–30, also Bax Music, Musicstore BE, Alpine own site).  
+- NIOSH Sound Level Meter app (iOS only, lab-validated) and practical matching methods for home use.  
+- Typical practice/recording durations for apartment guitarists and studio rates already used in the series (€50–150/h).
+
+**What I decided NOT to do and why**  
+- Avoided deep product rankings, affiliate-style lists, or custom-moulded plug pricing (ages quickly; focus on readily available universal options).  
+- Did not re-cover headphone selection criteria, amp-sim volume tricks, or full acoustic-treatment advice (already in dedicated articles).  
+- Skipped occupational hearing-conservation programme details or medical diagnosis (out of scope; pointed readers to audiologists for existing issues).  
+- No specific venue or studio recommendations.
+
+**Notes for Cornel**  
+Fiftieth content piece. Fills the practical gap between “keep neighbours happy” and “keep your ears working for the next decade of practice, lessons, and studio bookings.” SEO-relevant (“hearing protection apartment guitarists Belgium Netherlands”, “safe headphone levels home recording guitar BE NL”, “musicians earplugs Thomann Bax”), locally grounded with retail and regulatory context, and supports the series goal of sustainable practice. Ready for your morning review.
+
 ## 2026-12-21
 
 **What I built**  

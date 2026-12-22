@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Protecting Your Hearing and Managing Safe Monitoring Levels for Apartment Guitar Practice and Home Recording in Belgium and the Netherlands](content/2026-12-22-hearing-protection-safe-monitoring-apartment-guitarists-be-nl.md)**  
+  Practical 2026 guide for apartment guitarists in BE/NL on safe headphone and monitoring levels (roughly 70–78 dB(A) for most work), WHO/NIOSH exposure context, high-fidelity earplugs available via Thomann/Bax/Alpine, and simple break habits that keep long-term practice and home recording safer. Complements quiet-practice, headphones, and studio-prep articles.
+
 - **[Choosing Guitar String Gauges for Comfortable Apartment Practice, Lessons, and Clean Studio Takes in Belgium and the Netherlands](content/2026-12-21-choosing-guitar-string-gauges-apartment-practice-studio-be-nl.md)**  
   Practical 2026 guide for apartment guitarists and adult learners in BE/NL on electric (9-42 vs 10-46) and acoustic (light/custom-light) gauges that reduce fretting fatigue, support quiet practice, and deliver consistent tone for home demos and paid studio sessions. Complements the existing setup and strings article without overlapping it.
 
