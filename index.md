@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Adjusting Electric Guitar Pickup Height for Clearer Tone and Better Home Recordings in Belgian and Dutch Apartments](content/2026-12-23-adjusting-electric-guitar-pickup-height-home-recordings-studio-be-nl.md)**  
+  Practical 2026 guide for apartment guitarists in BE/NL on measuring and adjusting pickup height (starting points for single-coils and humbuckers) to improve clarity, balance, dynamics and DI/amp-sim recordings without new gear. Complements setup, signal-chain and DI-delivery articles.
+
 - **[Protecting Your Hearing and Managing Safe Monitoring Levels for Apartment Guitar Practice and Home Recording in Belgium and the Netherlands](content/2026-12-22-hearing-protection-safe-monitoring-apartment-guitarists-be-nl.md)**  
   Practical 2026 guide for apartment guitarists in BE/NL on safe headphone and monitoring levels (roughly 70–78 dB(A) for most work), WHO/NIOSH exposure context, high-fidelity earplugs available via Thomann/Bax/Alpine, and simple break habits that keep long-term practice and home recording safer. Complements quiet-practice, headphones, and studio-prep articles.
 

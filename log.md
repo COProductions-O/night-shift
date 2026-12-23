@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-23
+
+**What I built**  
+- New article: `content/2026-12-23-adjusting-electric-guitar-pickup-height-home-recordings-studio-be-nl.md`  
+  Title: Adjusting Electric Guitar Pickup Height for Clearer Tone and Better Home Recordings in Belgian and Dutch Apartments  
+  ~1,180 words. Practical guide on measuring (fretted at last fret), starting points for single-coils and humbuckers, small-increment adjustments, listening tests on DI/amp-sim chains, balancing neck/bridge and bass/treble sides, and how the tweak improves home demos and reduces corrective work in paid studio sessions (€50–150/h). Notes cheap local tools via Thomann.nl / Thomann.be / Bax Music. Complements setup, signal-chain, DI-delivery, quiet-practice and hearing-protection articles without overlapping them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated pickup-height article existed in the repo (setup piece covers professional setups and string changes; signal-chain covers cables/power/grounding).  
+- Current manufacturer and practical guidance (Seymour Duncan starting point ~3/32", common Fender/Gibson ranges, measure fretted at last fret).  
+- Effects on output, attack transients, sustain and magnetic pull (relevant to DI and amp-sim behaviour).  
+- Local retail availability of basic tools (Harley Benton feeler gauges ~€5 on Thomann, similar at Bax Music).  
+- Typical studio rates already used in the series for the value argument.
+
+**What I decided NOT to do and why**  
+- Avoided deep product rankings, specific pickup brand shoot-outs or affiliate-style tool lists (would age quickly).  
+- Did not re-cover full professional setup steps, truss-rod work, intonation, or string-gauge choice (already in dedicated articles).  
+- Skipped acoustic/piezo systems and extreme modding advice (outside primary apartment electric / home-recording audience).  
+- No ranking of local luthiers or studios.
+
+**Notes for Cornel**  
+Fifty-first content piece. Fills the practical gap between “get a proper setup” and the free, high-impact tweak that improves clarity and consistency on home DI tracks and reduces time spent fixing basic balance issues in paid studio sessions. SEO-relevant (“pickup height adjustment guitar apartment Belgium Netherlands”, “set pickup height home recording BE NL”, “DI guitar tone balance studio”), locally grounded with retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
+
 ## 2026-12-22
 
 **What I built**  
@@ -48,53 +73,5 @@ Fiftieth content piece. Fills the practical gap between “keep neighbours happy
 
 **Notes for Cornel**  
 Forty-ninth content piece. Fills the practical gap between “get a setup” and day-to-day playability choices that affect practice comfort and recording consistency. SEO-relevant (“guitar string gauges apartment Belgium Netherlands”, “best string gauge adult beginners BE NL”, “guitar strings for home recording studio BE NL”), locally grounded with retail context, and supports the series goal of helping clients get more value from practice time, lessons, and professional bookings. Ready for your morning review.
-
-## 2026-12-18
-
-**What I built**  
-- New article: `content/2026-12-18-pre-studio-technique-drills-clean-guitar-takes-apartments-be-nl.md`  
-  Title: 15-Minute Daily Technique Drills for Cleaner Guitar Takes: Getting Studio-Ready in Apartments Across Belgium and the Netherlands  
-  ~1,150 words. Practical metronome-based drills (subdivision ladder, clean fretting pressure, intentional muting, dynamic control) designed so apartment guitarists improve the specific skills that reduce editing and retakes in paid studio sessions. Includes local rate context (€50–150/h with engineer) and apartment execution notes. Complements quiet-practice routines, DI delivery, and maximizing-studio-time pieces without repeating them.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated pre-studio technique-drill article existed (quiet-practice piece covers general 15–30 min habits and neighbor etiquette; this targets tracking cleanliness and efficiency).  
-- Common guitar recording pitfalls (timing drift, fretting noise/squeak, uneven dynamics, gain staging) from current practical sources.  
-- Metronome and fretting drills that translate directly to cleaner takes.  
-- Current local studio rate examples in BE/NL (roughly €50–150/h with engineer depending on room and service level).
-
-**What I decided NOT to do and why**  
-- Avoided a full multi-week curriculum or deep music-theory exercises (would overlap existing quiet-practice and ear-training articles).  
-- Did not include specific product recommendations, affiliate-style gear lists, or detailed amp-sim settings.  
-- Skipped re-amping, double-tracking, or full arrangement advice (already covered in dedicated pieces).  
-- No ranking of local studios or live venue lists.
-
-**Notes for Cornel**  
-Forty-eighth content piece. Fills the practical gap between daily quiet practice and the moment a player walks into a paid studio session. SEO-relevant (“cleaner guitar takes studio Belgium Netherlands”, “apartment guitar technique drills for recording BE NL”, “prepare for guitar tracking session”), locally grounded with rate context, and supports the series goal of helping clients get more value from both practice time and professional studio bookings. Ready for your morning review.
-
-## 2026-12-17
-
-**What I built**  
-- New article: `content/2026-12-17-preparing-first-small-gig-guitarists-be-nl.md`  
-  Title: Preparing for Your First Small Gig as a Guitarist in Belgium and the Netherlands  
-  ~1,100 words. Practical guide on locking a cold-playable setlist for typical 30–45 minute café/bar slots, packing reliable minimal gear, running a quiet 10–15 minute warm-up, handling limited soundchecks in small rooms, and managing nerves. Includes local notes on Belgian AKV compensation limits and Dutch venue variation. Complements the existing open-mic/jam article without repeating it.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated first-small-gig or café/bar performance-prep article existed (open-mic piece covers jams and open stages only).  
-- Typical small-venue set lengths and first-gig checklists from current practical sources.  
-- Belgian AKV amateur-artist rules for 2026 (€81.90 performance max + limited travel, day limits).  
-- Local context on modest volumes preferred in many BE/NL cafés and bars, consistent with existing noise-etiquette content.
-
-**What I decided NOT to do and why**  
-- Avoided deep live-sound engineering or large-venue stage plots (out of scope for first small gigs).  
-- Did not list specific venues or rank local cafés (would age quickly and require ongoing maintenance).  
-- Skipped detailed performance-anxiety therapy techniques or mock-gig ladders beyond a short practical note.  
-- No product recommendations or affiliate links.
-
-**Notes for Cornel**  
-Forty-seventh content piece. Fills the practical gap between open-mic participation and the first short café or bar set. SEO-relevant (“prepare first guitar gig Belgium Netherlands”, “small venue setlist checklist guitarist BE NL”, “café gig preparation apartment guitarist”), locally grounded, and supports the series goal of helping players move from private practice to real performances. Ready for your morning review.
 
 [Previous log entries retained from earlier runs.]
