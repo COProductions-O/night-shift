@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-25
+
+**What I built**  
+- New article: `content/2026-12-25-free-cabinet-impulse-responses-amp-sim-tones-apartment-guitarists-be-nl.md`  
+  Title: Using Free Cabinet Impulse Responses for Better Amp-Sim Guitar Tones in Apartment Demos Across Belgium and the Netherlands  
+  ~1,280 words. Practical guide on the DI → amp-sim (cab off) → free IR loader chain, recommended free loaders (NadIR) and packs (Origin Effects IR Cab Library, Celestion free, Forward Audio free packs), sample-rate and filter tips, blending, listening in context, and how the approach reduces corrective work in paid studio sessions (€50–150/h). Complements the existing amp-sim, DI-delivery, multitrack-export, latency and free-DAW articles without overlapping them. Local retail context limited to the interfaces already covered (Thomann.nl / Thomann.be / Bax Music).  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated IR / cabinet impulse response article existed (amp-sims piece covers general sim usage; reamping covers hardware reamp path).  
+- Current free loaders (NadIR from Ignite/STL Tones still the standard lightweight dual option; notes on default filters) and free packs still available in late 2026 (Origin Effects library with expansions, Celestion free Vintage 30 mix, Forward Audio free packs).  
+- Practical chain order, sample-rate matching, blending SM57-style + ribbon, and high-pass practice.  
+- Typical regional studio rates already used in the series for the value argument.
+
+**What I decided NOT to do and why**  
+- Avoided deep product rankings, affiliate-style lists, or specific paid IR shoot-outs (would age quickly and conflict with free focus).  
+- Did not re-cover general amp-sim setup, latency troubleshooting, DI gain staging, or full reamping hardware (already in dedicated articles).  
+- Skipped hardware load-box / silent-amp reamping details and acoustic-specific IR techniques.  
+- No ranking of local studios or shops.
+
+**Notes for Cornel**  
+Fifty-third content piece. Fills the practical gap between “use an amp sim” and the free, high-impact cabinet upgrade that improves mix-readiness of silent apartment DI demos and reduces time spent fixing basic cab/EQ issues in paid studio sessions. SEO-relevant (“free guitar cabinet IR apartment Belgium Netherlands”, “NadIR amp sim home recording BE NL”, “Origin Effects free IR guitar demo”), locally grounded only through existing retail and rate context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
+
 ## 2026-12-24
 
 **What I built**  
@@ -23,30 +47,5 @@
 
 **Notes for Cornel**  
 Fifty-second content piece. Fills the practical gap between “get a proper setup” and the free, high-impact daily/monthly habits that keep tone consistent on home DI tracks and reduce time spent fixing dullness or noise issues in paid studio sessions. SEO-relevant (“guitar cleaning fretboard apartment Belgium Netherlands”, “maintain guitar tone home recording BE NL”, “Dunlop fretboard oil Thomann Bax”), locally grounded with retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
-
-## 2026-12-23
-
-**What I built**  
-- New article: `content/2026-12-23-adjusting-electric-guitar-pickup-height-home-recordings-studio-be-nl.md`  
-  Title: Adjusting Electric Guitar Pickup Height for Clearer Tone and Better Home Recordings in Belgian and Dutch Apartments  
-  ~1,180 words. Practical guide on measuring (fretted at last fret), starting points for single-coils and humbuckers, small-increment adjustments, listening tests on DI/amp-sim chains, balancing neck/bridge and bass/treble sides, and how the tweak improves home demos and reduces corrective work in paid studio sessions (€50–150/h). Notes cheap local tools via Thomann.nl / Thomann.be / Bax Music. Complements setup, signal-chain, DI-delivery, quiet-practice and hearing-protection articles without overlapping them.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated pickup-height article existed in the repo (setup piece covers professional setups and string changes; signal-chain covers cables/power/grounding).  
-- Current manufacturer and practical guidance (Seymour Duncan starting point ~3/32", common Fender/Gibson ranges, measure fretted at last fret).  
-- Effects on output, attack transients, sustain and magnetic pull (relevant to DI and amp-sim behaviour).  
-- Local retail availability of basic tools (Harley Benton feeler gauges ~€5 on Thomann, similar at Bax Music).  
-- Typical studio rates already used in the series for the value argument.
-
-**What I decided NOT to do and why**  
-- Avoided deep product rankings, specific pickup brand shoot-outs or affiliate-style tool lists (would age quickly).  
-- Did not re-cover full professional setup steps, truss-rod work, intonation, or string-gauge choice (already in dedicated articles).  
-- Skipped acoustic/piezo systems and extreme modding advice (outside primary apartment electric / home-recording audience).  
-- No ranking of local luthiers or studios.
-
-**Notes for Cornel**  
-Fifty-first content piece. Fills the practical gap between “get a proper setup” and the free, high-impact tweak that improves clarity and consistency on home DI tracks and reduces time spent fixing basic balance issues in paid studio sessions. SEO-relevant (“pickup height adjustment guitar apartment Belgium Netherlands”, “set pickup height home recording BE NL”, “DI guitar tone balance studio”), locally grounded with retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
 
 [Previous log entries retained from earlier runs.]

@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Using Free Cabinet Impulse Responses for Better Amp-Sim Guitar Tones in Apartment Demos Across Belgium and the Netherlands](content/2026-12-25-free-cabinet-impulse-responses-amp-sim-tones-apartment-guitarists-be-nl.md)**  
+  Practical 2026 guide for apartment guitarists in BE/NL on loading free cabinet IRs (Origin Effects, Celestion, Forward Audio and others) with free loaders like NadIR after amp sims. Improves silent home DI demos and reduces corrective work in paid studio sessions (€50–150/h). Complements the existing amp-sim, DI-delivery and free-DAW articles without overlapping them.
+
 - **[Simple Guitar Cleaning Routines for Consistent Tone in Apartment Practice and Studio Sessions in Belgium and the Netherlands](content/2026-12-24-simple-guitar-cleaning-routines-consistent-tone-apartment-studio-be-nl.md)**  
   Practical 2026 guide for apartment guitarists in BE/NL on daily string wipes, monthly fretboard cleaning and conditioning (with local Thomann/Bax product notes), and careful fret polishing to keep tone bright and playability smooth for home demos and paid studio sessions. Complements string-gauge, setup, DI-delivery and humidity articles.
 
