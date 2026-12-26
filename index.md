@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Safely Transporting Your Guitar on Trains and Public Transport in Belgium and the Netherlands](content/2026-12-26-transporting-guitar-public-transport-trains-be-nl.md)**  
+  Practical 2026 guide for apartment guitarists in BE/NL on gig bags versus hard cases (with current Thomann/Bax pricing), NS and NMBS/SNCB rules including seat-occupancy expectations, placement on trains/trams/buses, winter acclimatisation, and how reliable transport supports lessons and paid studio sessions. Complements first-gig, open-mic, and quiet-practice articles.
+
 - **[Using Free Cabinet Impulse Responses for Better Amp-Sim Guitar Tones in Apartment Demos Across Belgium and the Netherlands](content/2026-12-25-free-cabinet-impulse-responses-amp-sim-tones-apartment-guitarists-be-nl.md)**  
   Practical 2026 guide for apartment guitarists in BE/NL on loading free cabinet IRs (Origin Effects, Celestion, Forward Audio and others) with free loaders like NadIR after amp sims. Improves silent home DI demos and reduces corrective work in paid studio sessions (€50–150/h). Complements the existing amp-sim, DI-delivery and free-DAW articles without overlapping them.
 

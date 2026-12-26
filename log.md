@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-26
+
+**What I built**  
+- New article: `content/2026-12-26-transporting-guitar-public-transport-trains-be-nl.md`  
+  Title: Safely Transporting Your Guitar on Trains and Public Transport in Belgium and the Netherlands  
+  ~1,200 words. Practical guide on gig bag vs hard case for local travel, current NS (Netherlands) hand-luggage and seat-occupancy expectations, NMBS/SNCB portable-instrument allowance, placement on trains/trams/buses, winter acclimatisation, and how reliable transport supports lessons (€30–45/h) and studio sessions (€50–150/h). Local retail notes limited to Thomann and Bax Music price ranges for bags and ABS cases. Complements first-gig, open-mic, and quiet-practice articles without overlapping them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated transport/public-transport article existed in the repo.  
+- NS domestic rules (instruments permitted, recent seat-occupancy emphasis, balcony space for larger items) and NMBS/SNCB portable musical instruments free-of-charge status.  
+- Current Thomann Eco/standard gig-bag pricing (~€15–25) and ABS hard-case range (~€70–90); Bax Music availability for similar items.  
+- Practical handling points from musician travel guides relevant to BE/NL urban trains (acclimatisation, visibility, aisle clearance).  
+- Typical regional studio and lesson rates already used in the series for the value argument.
+
+**What I decided NOT to do and why**  
+- Avoided flying/airline rules (different problem set and already well covered elsewhere).  
+- Did not produce product rankings, affiliate-style lists, or specific model shoot-outs (would age quickly).  
+- Skipped deep humidity-control or long-term storage advice (already covered in dedicated articles).  
+- No ranking of local studios, shops, or teachers.
+
+**Notes for Cornel**  
+Fifty-fourth content piece. Fills the practical gap between “prepare for the gig/lesson/studio” and the actual movement of the instrument through Belgian and Dutch public transport. SEO-relevant (“guitar on train Belgium Netherlands”, “NS gitaar vervoeren”, “gig bag vs hard case apartment BE NL”), locally grounded with operator rules and retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
+
 ## 2026-12-25
 
 **What I built**  
@@ -23,29 +48,5 @@
 
 **Notes for Cornel**  
 Fifty-third content piece. Fills the practical gap between “use an amp sim” and the free, high-impact cabinet upgrade that improves mix-readiness of silent apartment DI demos and reduces time spent fixing basic cab/EQ issues in paid studio sessions. SEO-relevant (“free guitar cabinet IR apartment Belgium Netherlands”, “NadIR amp sim home recording BE NL”, “Origin Effects free IR guitar demo”), locally grounded only through existing retail and rate context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
-
-## 2026-12-24
-
-**What I built**  
-- New article: `content/2026-12-24-simple-guitar-cleaning-routines-consistent-tone-apartment-studio-be-nl.md`  
-  Title: Simple Guitar Cleaning Routines for Consistent Tone in Apartment Practice and Studio Sessions in Belgium and the Netherlands  
-  ~1,370 words. Practical guide on the 30-second daily string/fretboard wipe, monthly deeper cleaning and conditioning (distinguishing unfinished rosewood/ebony vs finished maple), careful fret polishing, and a pre-recording checklist. Emphasizes brighter tone, smoother playability, and reduced corrective work in paid studio sessions (€50–150/h). Notes readily available kits (Dunlop Formula 65, MusicNomad) via Thomann.nl / Thomann.be / Bax Music. Complements string-gauge, setup, humidity, DI-delivery and maximizing-studio-time articles without overlapping them.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated cleaning/maintenance article existed (setup covers professional work and string changes; humidity covers climate control).  
-- Current practical guidance on safe methods for different fretboard woods, daily vs string-change routines, and why cleaning improves vibration and reduces noise.  
-- Local retail availability and pricing range for common kits (Dunlop Formula 65 Body & Fingerboard kits ~€14–25, full GuitarTech kits ~€39, MusicNomad options) on Thomann.nl and Bax Music.  
-- Typical regional studio rates already used in the series for the value argument.
-
-**What I decided NOT to do and why**  
-- Avoided deep product rankings, affiliate-style lists, or specific brand shoot-outs (would age quickly).  
-- Did not re-cover professional setup steps, string-gauge choice, humidity control systems, or full signal-chain advice (already in dedicated articles).  
-- Skipped advanced luthier techniques, steel-wool methods near pickups as primary advice, or acoustic-specific deep dives beyond general notes.  
-- No ranking of local repair shops or studios.
-
-**Notes for Cornel**  
-Fifty-second content piece. Fills the practical gap between “get a proper setup” and the free, high-impact daily/monthly habits that keep tone consistent on home DI tracks and reduce time spent fixing dullness or noise issues in paid studio sessions. SEO-relevant (“guitar cleaning fretboard apartment Belgium Netherlands”, “maintain guitar tone home recording BE NL”, “Dunlop fretboard oil Thomann Bax”), locally grounded with retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
 
 [Previous log entries retained from earlier runs.]
