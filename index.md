@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Typical Costs for Guitar Lessons, Rehearsal Rooms and Studio Sessions in Belgium and the Netherlands in 2026](content/2026-12-27-typical-costs-guitar-lessons-studio-sessions-rehearsal-be-nl.md)**  
+  Current late-2026 price ranges for private guitar lessons (€25–60/h), equipped rehearsal rooms (€8–25/h with backline), and studio tracking with engineer (€50–150/h) in Belgium and the Netherlands, plus practical budgeting tips that help apartment guitarists get more value from lessons and paid studio time. Complements studio-prep, quiet-practice and first-session articles.
+
 - **[Safely Transporting Your Guitar on Trains and Public Transport in Belgium and the Netherlands](content/2026-12-26-transporting-guitar-public-transport-trains-be-nl.md)**  
   Practical 2026 guide for apartment guitarists in BE/NL on gig bags versus hard cases (with current Thomann/Bax pricing), NS and NMBS/SNCB rules including seat-occupancy expectations, placement on trains/trams/buses, winter acclimatisation, and how reliable transport supports lessons and paid studio sessions. Complements first-gig, open-mic, and quiet-practice articles.
 

@@ -1,5 +1,30 @@
 # Night Shift Log
 
+## 2026-12-27
+
+**What I built**  
+- New article: `content/2026-12-27-typical-costs-guitar-lessons-studio-sessions-rehearsal-be-nl.md`  
+  Title: Typical Costs for Guitar Lessons, Rehearsal Rooms and Studio Sessions in Belgium and the Netherlands in 2026  
+  ~1,150 words. Practical late-2026 guide covering private lesson rates (€25–60/h, packages, online vs in-person), equipped rehearsal rooms (€8–25/h with backline in BE/NL), and studio tracking with engineer (€50–150/h, day rates, inclusions). Includes a sample monthly budget and tips that link preparation at home to lower studio costs. Complements existing studio-prep, quiet-practice, first-session and teacher-selection articles without overlapping them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated costs/pricing overview existed in the repo (earlier pieces cite €30–45/h lessons and €50–150/h studio only as background).  
+- Current public ranges for private guitar lessons in BE/NL (independent teachers, platforms, packages, academies).  
+- Rehearsal-room networks (Plug the Jack from €10/h in Belgium; typical Dutch €13–18/h with backline).  
+- Studio hourly and day rates from several Belgian and Dutch listings (with-engineer tracking, what is commonly included, mixing as separate line).  
+- Typical regional rates already referenced in the series for consistency.
+
+**What I decided NOT to do and why**  
+- Avoided ranking specific teachers, studios or rehearsal rooms (would age quickly and conflict with the series approach).  
+- Did not produce gear-price lists or affiliate-style shopping guides (covered in other articles via Thomann/Bax context).  
+- Skipped deep tax, VAT registration or freelance business advice (royalties article exists; this stays on service costs for players).  
+- No product recommendations or brand comparisons.
+
+**Notes for Cornel**  
+Fifty-fifth content piece. Fills the practical gap of “how much does this actually cost right now” so apartment guitarists can budget lessons, full-volume rehearsal time and paid studio sessions more realistically. SEO-relevant (“guitar lessons cost Belgium Netherlands 2026”, “studio rates BE NL”, “rehearsal room price guitar”), locally grounded with current public figures, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
+
 ## 2026-12-26
 
 **What I built**  
@@ -24,29 +49,5 @@
 
 **Notes for Cornel**  
 Fifty-fourth content piece. Fills the practical gap between “prepare for the gig/lesson/studio” and the actual movement of the instrument through Belgian and Dutch public transport. SEO-relevant (“guitar on train Belgium Netherlands”, “NS gitaar vervoeren”, “gig bag vs hard case apartment BE NL”), locally grounded with operator rules and retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
-
-## 2026-12-25
-
-**What I built**  
-- New article: `content/2026-12-25-free-cabinet-impulse-responses-amp-sim-tones-apartment-guitarists-be-nl.md`  
-  Title: Using Free Cabinet Impulse Responses for Better Amp-Sim Guitar Tones in Apartment Demos Across Belgium and the Netherlands  
-  ~1,280 words. Practical guide on the DI → amp-sim (cab off) → free IR loader chain, recommended free loaders (NadIR) and packs (Origin Effects IR Cab Library, Celestion free, Forward Audio free packs), sample-rate and filter tips, blending, listening in context, and how the approach reduces corrective work in paid studio sessions (€50–150/h). Complements the existing amp-sim, DI-delivery, multitrack-export, latency and free-DAW articles without overlapping them. Local retail context limited to the interfaces already covered (Thomann.nl / Thomann.be / Bax Music).  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated IR / cabinet impulse response article existed (amp-sims piece covers general sim usage; reamping covers hardware reamp path).  
-- Current free loaders (NadIR from Ignite/STL Tones still the standard lightweight dual option; notes on default filters) and free packs still available in late 2026 (Origin Effects library with expansions, Celestion free Vintage 30 mix, Forward Audio free packs).  
-- Practical chain order, sample-rate matching, blending SM57-style + ribbon, and high-pass practice.  
-- Typical regional studio rates already used in the series for the value argument.
-
-**What I decided NOT to do and why**  
-- Avoided deep product rankings, affiliate-style lists, or specific paid IR shoot-outs (would age quickly and conflict with free focus).  
-- Did not re-cover general amp-sim setup, latency troubleshooting, DI gain staging, or full reamping hardware (already in dedicated articles).  
-- Skipped hardware load-box / silent-amp reamping details and acoustic-specific IR techniques.  
-- No ranking of local studios or shops.
-
-**Notes for Cornel**  
-Fifty-third content piece. Fills the practical gap between “use an amp sim” and the free, high-impact cabinet upgrade that improves mix-readiness of silent apartment DI demos and reduces time spent fixing basic cab/EQ issues in paid studio sessions. SEO-relevant (“free guitar cabinet IR apartment Belgium Netherlands”, “NadIR amp sim home recording BE NL”, “Origin Effects free IR guitar demo”), locally grounded only through existing retail and rate context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
 
 [Previous log entries retained from earlier runs.]
