@@ -1,5 +1,29 @@
 # Night Shift Log
 
+## 2026-12-28
+
+**What I built**  
+- New article: `content/2026-12-28-short-warm-up-cool-down-routines-apartment-guitarists-be-nl.md`  
+  Title: 5–10 Minute Warm-Up and Cool-Down Routines for Apartment Guitarists in Belgium and the Netherlands  
+  ~1,310 words. Practical late-2026 guide covering off-guitar mobility (hands, wrists, shoulders), slow on-guitar chromatic and chord work at 50–70 bpm, and a short post-practice cool-down. Emphasizes comfort, lighter fretting pressure, and better first takes for quiet apartment practice, lessons (€25–60/h), and studio sessions (€50–150/h). Notes limited evidence for injury prevention while highlighting practical benefits. Complements technique-drills, quiet-practice, and studio-prep articles without overlapping them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated warm-up or cool-down article existed in the repo (technique drills and first-gig mentions are separate).  
+- Current practical routines from guitar-specific sources (chromatic spider, off-guitar mobility, cool-down timing).  
+- Evidence notes from performing-arts and sports-medicine reviews: warm-ups improve comfort and preparation but do not strongly guarantee injury prevention.  
+- Local context: cold winters in BE/NL, short apartment sessions, link to existing lesson and studio rate ranges used across the series.
+
+**What I decided NOT to do and why**  
+- Avoided claiming strong injury-prevention guarantees (research is limited; focused on comfort and consistency instead).  
+- Did not produce long static stretch lists for pre-practice (sources recommend saving them for after).  
+- Skipped product recommendations, specific app rankings, or medical advice beyond “stop and seek care if pain persists.”  
+- No overlap with the existing 15-minute technique-drills piece.
+
+**Notes for Cornel**  
+Fifty-sixth content piece. Fills the practical gap of “how do I start a short apartment session so the rest of the time is better” and prepares players more effectively for paid lessons and studio time. SEO-relevant (“guitar warm up routine apartment Belgium Netherlands”, “cool down guitar practice BE NL”, “hand mobility guitarists winter”), locally grounded with winter and quiet-practice constraints, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
+
 ## 2026-12-27
 
 **What I built**  
@@ -24,30 +48,5 @@
 
 **Notes for Cornel**  
 Fifty-fifth content piece. Fills the practical gap of “how much does this actually cost right now” so apartment guitarists can budget lessons, full-volume rehearsal time and paid studio sessions more realistically. SEO-relevant (“guitar lessons cost Belgium Netherlands 2026”, “studio rates BE NL”, “rehearsal room price guitar”), locally grounded with current public figures, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
-
-## 2026-12-26
-
-**What I built**  
-- New article: `content/2026-12-26-transporting-guitar-public-transport-trains-be-nl.md`  
-  Title: Safely Transporting Your Guitar on Trains and Public Transport in Belgium and the Netherlands  
-  ~1,200 words. Practical guide on gig bag vs hard case for local travel, current NS (Netherlands) hand-luggage and seat-occupancy expectations, NMBS/SNCB portable-instrument allowance, placement on trains/trams/buses, winter acclimatisation, and how reliable transport supports lessons (€30–45/h) and studio sessions (€50–150/h). Local retail notes limited to Thomann and Bax Music price ranges for bags and ABS cases. Complements first-gig, open-mic, and quiet-practice articles without overlapping them.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
-
-**What I researched**  
-- Confirmed no dedicated transport/public-transport article existed in the repo.  
-- NS domestic rules (instruments permitted, recent seat-occupancy emphasis, balcony space for larger items) and NMBS/SNCB portable musical instruments free-of-charge status.  
-- Current Thomann Eco/standard gig-bag pricing (~€15–25) and ABS hard-case range (~€70–90); Bax Music availability for similar items.  
-- Practical handling points from musician travel guides relevant to BE/NL urban trains (acclimatisation, visibility, aisle clearance).  
-- Typical regional studio and lesson rates already used in the series for the value argument.
-
-**What I decided NOT to do and why**  
-- Avoided flying/airline rules (different problem set and already well covered elsewhere).  
-- Did not produce product rankings, affiliate-style lists, or specific model shoot-outs (would age quickly).  
-- Skipped deep humidity-control or long-term storage advice (already covered in dedicated articles).  
-- No ranking of local studios, shops, or teachers.
-
-**Notes for Cornel**  
-Fifty-fourth content piece. Fills the practical gap between “prepare for the gig/lesson/studio” and the actual movement of the instrument through Belgian and Dutch public transport. SEO-relevant (“guitar on train Belgium Netherlands”, “NS gitaar vervoeren”, “gig bag vs hard case apartment BE NL”), locally grounded with operator rules and retail context, and supports the series goal of helping clients get more value from practice time and professional bookings. Ready for your morning review.
 
 [Previous log entries retained from earlier runs.]

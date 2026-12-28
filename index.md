@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[5–10 Minute Warm-Up and Cool-Down Routines for Apartment Guitarists in Belgium and the Netherlands](content/2026-12-28-short-warm-up-cool-down-routines-apartment-guitarists-be-nl.md)**  
+  Practical late-2026 guide for apartment guitarists in BE/NL on short off-guitar mobility and slow on-guitar warm-ups (plus cool-downs) that improve comfort, consistency, and readiness for quiet home practice, lessons (€25–60/h), and paid studio sessions (€50–150/h). Complements technique-drills, quiet-practice, and studio-prep articles without overlapping them.
+
 - **[Typical Costs for Guitar Lessons, Rehearsal Rooms and Studio Sessions in Belgium and the Netherlands in 2026](content/2026-12-27-typical-costs-guitar-lessons-studio-sessions-rehearsal-be-nl.md)**  
   Current late-2026 price ranges for private guitar lessons (€25–60/h), equipped rehearsal rooms (€8–25/h with backline), and studio tracking with engineer (€50–150/h) in Belgium and the Netherlands, plus practical budgeting tips that help apartment guitarists get more value from lessons and paid studio time. Complements studio-prep, quiet-practice and first-session articles.
 
