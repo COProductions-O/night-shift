@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Getting Realistic Free Amp Tones with Neural Amp Modeler (NAM) for Apartment Guitarists in Belgium and the Netherlands](content/2026-12-30-neural-amp-modeler-nam-free-tones-apartment-guitarists-be-nl.md)**  
+  Practical late-2026 guide for apartment guitarists in BE/NL on using free Neural Amp Modeler (NAM) and TONE3000 A2 captures for realistic quiet practice and demo recording without a real amp. Covers interface setup, latency, gain staging, IRs, free DAWs, and preparation for paid studio sessions (€50–150/h). Complements amp-sim, IR, latency, and free-DAW articles.
+
 - **[Finding Local Guitar Techs and Luthiers for Setup and Repairs in Belgium and the Netherlands](content/2026-12-29-finding-local-guitar-techs-luthiers-setup-repairs-be-nl.md)**  
   Practical late-2026 guide for apartment guitarists in BE/NL on locating local techs and luthiers (networks and independents), typical setup costs (€35–€85), preparing the instrument, and why a professional setup improves quiet practice, lessons (€25–60/h), and paid studio sessions (€50–150/h). Complements string-gauge, humidity, cleaning, and fret-buzz articles.
 

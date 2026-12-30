@@ -1,5 +1,28 @@
 # Night Shift Log
 
+## 2026-12-30
+
+**What I built**  
+- New article: `content/2026-12-30-neural-amp-modeler-nam-free-tones-apartment-guitarists-be-nl.md`  
+  Title: Getting Realistic Free Amp Tones with Neural Amp Modeler (NAM) for Apartment Guitarists in Belgium and the Netherlands  
+  ~1,180 words. Practical late-2026 guide covering free NAM + TONE3000 A2 plugin setup, interface and latency considerations for apartments, amp-only vs full-rig captures, gain staging, free IR use, free DAW workflow, and how quiet home tones prepare players for lessons (€25–60/h) and paid studio sessions (€50–150/h). Complements existing amp-sim, free-IR, latency, free-DAW, DI-delivery and interface articles without duplicating them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated NAM/TONE3000 article existed (prior pieces cover general amp sims and free IRs).  
+- Current status of NAM A2 (default since June 2026), free official Gateway and TONE3000 plugins (September 2026 launch with in-plugin library), buffer/latency practical ranges (128 samples at 48 kHz as solid starting point), capture types, and gain-staging norms from public guides.  
+- Local context: quiet apartment constraints, common used interfaces on Marktplaats/2dehands, and value relative to studio time.
+
+**What I decided NOT to do and why**  
+- Avoided a full “best free amp sims 2026” roundup (would overlap the existing amp-sims article).  
+- Did not include step-by-step capture-your-own-amp instructions (requires extra gear most apartment players lack; kept optional note only).  
+- Skipped product affiliate links, ranked “best captures” lists that age quickly, or claims of perfect real-amp replacement.  
+- No deep technical ESR or neural-network details beyond what is useful for players.
+
+**Notes for Cornel**  
+Fifty-eighth content piece. Fills the current 2026 gap around free high-quality neural captures for quiet home work. SEO-relevant (“Neural Amp Modeler NAM TONE3000 apartment guitar Belgium Netherlands 2026”, “free amp tones home recording BE NL”), practical for clients preparing demos or studio visits, and grounded in existing series topics. Ready for your morning review.
+
 ## 2026-12-29
 
 **What I built**  
@@ -23,14 +46,5 @@
 
 **Notes for Cornel**  
 Fifty-seventh content piece. Fills the practical gap of “who do I take this to and what should I expect” so apartment guitarists can get instruments playing better before lessons and studio time. SEO-relevant (“guitar setup cost Belgium Netherlands 2026”, “find luthier Antwerp Brussels Amsterdam”, “gitaar afstellen BE NL”), locally grounded with current public figures and climate notes, and supports the series goal of helping clients get more value from practice and professional bookings. Ready for your morning review.
-
-## 2026-12-28
-
-**What I built**  
-- New article: `content/2026-12-28-short-warm-up-cool-down-routines-apartment-guitarists-be-nl.md`  
-  Title: 5–10 Minute Warm-Up and Cool-Down Routines for Apartment Guitarists in Belgium and the Netherlands  
-  ~1,310 words. Practical late-2026 guide covering off-guitar mobility (hands, wrists, shoulders), slow on-guitar chromatic and chord work at 50–70 bpm, and a short post-practice cool-down. Emphasizes comfort, lighter fretting pressure, and better first takes for quiet apartment practice, lessons (€25–60/h), and studio sessions (€50–150/h). Notes limited evidence for injury prevention while highlighting practical benefits. Complements technique-drills, quiet-practice, and studio-prep articles without overlapping them.  
-- Updated `index.md` with the new listing and one-line summary at the top.  
-- This log entry.
 
 [Previous log entries retained from earlier runs.]
