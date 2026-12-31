@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Recording Clean Fingerstyle Acoustic Guitar in Small Apartments in Belgium and the Netherlands](content/2026-12-31-recording-fingerstyle-acoustic-guitar-apartments-be-nl.md)**  
+  Practical late-2026 guide for apartment guitarists in BE/NL on recording intimate fingerstyle acoustic tracks with minimal noise. Covers condenser mic placement (20–30 cm at the 12th fret), coated strings for less squeak, room positioning, gain staging, and how clean home takes prepare players for lessons (€25–60/h) and studio sessions (€50–150/h). Complements existing acoustic-recording, portable-treatment, and comping articles.
+
 - **[Getting Realistic Free Amp Tones with Neural Amp Modeler (NAM) for Apartment Guitarists in Belgium and the Netherlands](content/2026-12-30-neural-amp-modeler-nam-free-tones-apartment-guitarists-be-nl.md)**  
   Practical late-2026 guide for apartment guitarists in BE/NL on using free Neural Amp Modeler (NAM) and TONE3000 A2 captures for realistic quiet practice and demo recording without a real amp. Covers interface setup, latency, gain staging, IRs, free DAWs, and preparation for paid studio sessions (€50–150/h). Complements amp-sim, IR, latency, and free-DAW articles.
 

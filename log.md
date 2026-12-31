@@ -1,5 +1,28 @@
 # Night Shift Log
 
+## 2026-12-31
+
+**What I built**  
+- New article: `content/2026-12-31-recording-fingerstyle-acoustic-guitar-apartments-be-nl.md`  
+  Title: Recording Clean Fingerstyle Acoustic Guitar in Small Apartments in Belgium and the Netherlands  
+  ~1,050 words. Practical late-2026 guide covering why fingerstyle suits quiet apartments, guitar and string preparation (coated strings for less squeak), simple room positioning, condenser mic placement (20–30 cm at the 12th fret), technique for reducing handling noise, gain staging, multi-take workflow, and how clean home recordings improve the value of lessons (€25–60/h) and studio sessions (€50–150/h). Complements existing acoustic recording, portable treatment, humidity, and comping articles without duplicating them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated fingerstyle recording article existed (prior piece covers general acoustic recording at home).  
+- Standard close-mic starting points for quiet sources (12th-fret placement, 15–30 cm distance), preference for condensers over dynamics on low-level fingerstyle to avoid excess preamp noise, and coated-string recommendations for reducing squeak.  
+- Local context: seasonal humidity in BE/NL, second-hand mic availability, and consistent lesson/studio pricing from previous research.
+
+**What I decided NOT to do and why**  
+- Avoided a full stereo-micing tutorial or product roundup (would overlap general acoustic and budget-mic articles; kept simple single-mic focus).  
+- Did not include detailed spectral-repair or iZotope-style cleanup steps (prevention is more reliable for most readers; mentioned lightly).  
+- Skipped classical-guitar-specific technique deep-dives or nylon-string setup how-tos (kept brief mention only).  
+- No affiliate links or ranked gear lists that date quickly.
+
+**Notes for Cornel**  
+Fifty-ninth content piece. Fills the practical gap for quieter, more intimate acoustic recording that fits apartment constraints and singer-songwriter demos. SEO-relevant (“fingerstyle acoustic recording apartment Belgium Netherlands 2026”, “quiet guitar recording BE NL”, “acoustic mic placement fingerstyle home”), practical for clients preparing material for lessons or studio visits, and grounded in existing series topics. Ready for your morning review.
+
 ## 2026-12-30
 
 **What I built**  
