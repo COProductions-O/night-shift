@@ -1,5 +1,28 @@
 # Night Shift Log
 
+## 2027-01-01
+
+**What I built**  
+- New article: `content/2027-01-01-setting-guitar-goals-progress-tracking-2027-apartment-players-be-nl.md`  
+  Title: Setting Practical Guitar Goals and Tracking Progress for 2027: A Guide for Apartment Players in Belgium and the Netherlands  
+  ~1,120 words. Practical early-2027 guide covering why vague resolutions fail, SMART goal examples that fit 15–25 minute quiet sessions, lightweight tracking with notes apps and monthly recordings, a simple weekly structure, and how clear goals plus records make private lessons (€25–60/h) and paid studio sessions (€50–150/h) more efficient. Complements quiet-practice, warm-up, studio-prep, and technique-drills articles without duplicating them.  
+- Updated `index.md` with the new listing and one-line summary at the top.  
+- This log entry.
+
+**What I researched**  
+- Confirmed no dedicated article on goal-setting, SMART goals, or progress tracking existed in the repo.  
+- Current public guidance on SMART goals for adult guitarists, deliberate practice principles, and simple tracking methods (session notes, tempo markers, monthly self-recordings).  
+- Local context: consistent early-2027 lesson pricing (€25–60/h private) and studio rates (€50–150/h) from prior research and recent public listings; winter/apartment constraints on practice volume and session length.
+
+**What I decided NOT to do and why**  
+- Avoided a full year-long curriculum or 90-day song plan (too broad and would overlap existing practice-routine and songwriting pieces).  
+- Did not include specific app recommendations or affiliate links for journals (methods stay tool-agnostic and age better).  
+- Skipped detailed theory or advanced technique goal examples that would duplicate existing drills and ear-training articles.  
+- No product roundups or ranked gear that dates quickly.
+
+**Notes for Cornel**  
+Sixtieth content piece. Fills the timely New Year gap around practical goal-setting and lightweight tracking that fits apartment constraints in BE/NL. SEO-relevant (“guitar goals 2027 Belgium Netherlands”, “progress tracking apartment guitarist BE NL”, “SMART goals guitar practice quiet”), practical for clients who want more value from lessons and studio bookings, and grounded in existing series topics. Ready for your morning review.
+
 ## 2026-12-31
 
 **What I built**  
