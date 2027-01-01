@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Setting Practical Guitar Goals and Tracking Progress for 2027: A Guide for Apartment Players in Belgium and the Netherlands](content/2027-01-01-setting-guitar-goals-progress-tracking-2027-apartment-players-be-nl.md)**  
+  Practical early-2027 guide for apartment guitarists in BE/NL on setting SMART goals, simple progress tracking with short notes and monthly recordings, and focused 15–25 minute sessions that improve quiet home practice, private lessons (€25–60/h), and paid studio sessions (€50–150/h). Complements quiet-practice, warm-up, studio-prep, and technique-drills articles without overlapping them.
+
 - **[Recording Clean Fingerstyle Acoustic Guitar in Small Apartments in Belgium and the Netherlands](content/2026-12-31-recording-fingerstyle-acoustic-guitar-apartments-be-nl.md)**  
   Practical late-2026 guide for apartment guitarists in BE/NL on recording intimate fingerstyle acoustic tracks with minimal noise. Covers condenser mic placement (20–30 cm at the 12th fret), coated strings for less squeak, room positioning, gain staging, and how clean home takes prepare players for lessons (€25–60/h) and studio sessions (€50–150/h). Complements existing acoustic-recording, portable-treatment, and comping articles.
 
