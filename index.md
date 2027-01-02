@@ -1,5 +1,8 @@
 # Published Articles
 
+- **[Building a Complete Song Demo with Guitar, Bass, Drums and Vocals in an Apartment Using Free Tools (Belgium and the Netherlands)](content/2027-01-02-building-full-song-demo-apartment-free-tools-be-nl.md)**  
+  Practical early-2027 guide for apartment guitarists in BE/NL on assembling full-song demos via quiet overdubs in free DAWs (Waveform Free, GarageBand, Cakewalk Sonar free tier). Covers tempo/click foundation, programmed drums, guitar and bass DI with amp sims, guide vocals, light mixing, and how a clear demo improves private lessons (€25–60/h) and paid studio sessions (€50–150/h). Notes the BandLab Studio paywall from 22 January 2027. Complements free-DAW, drum-sketch, electric/acoustic recording and studio-prep articles.
+
 - **[Setting Practical Guitar Goals and Tracking Progress for 2027: A Guide for Apartment Players in Belgium and the Netherlands](content/2027-01-01-setting-guitar-goals-progress-tracking-2027-apartment-players-be-nl.md)**  
   Practical early-2027 guide for apartment guitarists in BE/NL on setting SMART goals, simple progress tracking with short notes and monthly recordings, and focused 15–25 minute sessions that improve quiet home practice, private lessons (€25–60/h), and paid studio sessions (€50–150/h). Complements quiet-practice, warm-up, studio-prep, and technique-drills articles without overlapping them.
 
